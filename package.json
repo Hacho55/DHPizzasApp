@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "inquirer": "^7.0.0",
+    "inquirer": "^16.0.1",
     "require": "^2.4.20",
     "uglify-js": "^3.6.9"
   }
